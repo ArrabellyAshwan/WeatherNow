@@ -1,12 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WeatherNow | Weather Dashboard</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
     <main class="dashboard">
@@ -16,76 +18,54 @@
             <p>Your daily weather companion</p>
         </header>
 
-        <form class="search-form">
+        <!-- Search Form -->
+        <form class="search-form" id="searchForm">
             <label for="city">Search City</label>
-            <input type="text" id="city"
-                placeholder="Enter city name">
+            <input type="text" id="city" placeholder="Enter city name" aria-label="Enter city name">
             <button type="submit">Search</button>
         </form>
 
+        <p id="message" role="status"></p>
+
+        <!-- Temperature Unit Toggle -->
+        <div class="unit-toggle">
+            <button type="button" id="celsiusBtn">°C</button>
+            <button type="button" id="fahrenheitBtn">°F</button>
+        </div>
+
+        <!-- Current Weather -->
         <section class="current-weather">
+
             <div>
-                <p class="location">Warangal, India</p>
-                <h2>28°C</h2>
-                <p class="condition">☀️ Mostly Sunny</p>
+                <p class="location" id="location">Loading...</p>
+                <h2 id="temperature">--°C</h2>
+                <p class="condition" id="condition">Loading...</p>
             </div>
 
-            <div class="weather-icon">☀️</div>
+            <div class="weather-icon" id="weatherIcon">🌤️</div>
 
             <div class="details">
-                <p>💨 Wind Speed: 12 km/h</p>
-                <p>💧 Humidity: 65%</p>
+                <p id="wind">💨 Wind Speed: -- km/h</p>
+                <p id="humidity">💧 Humidity: --%</p>
             </div>
+
         </section>
 
+        <!-- Seven Day Forecast -->
         <section class="forecast">
             <h2>7-Day Forecast</h2>
 
-            <div class="forecast-container">
-
-                <div class="forecast-card">
-                    <h3>Mon</h3><span>☀️</span>
-                    <p>30° / 22°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Tue</h3><span>⛅</span>
-                    <p>29° / 21°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Wed</h3><span>🌧️</span>
-                    <p>26° / 20°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Thu</h3><span>☀️</span>
-                    <p>31° / 23°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Fri</h3><span>☁️</span>
-                    <p>27° / 21°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Sat</h3><span>⛅</span>
-                    <p>28° / 22°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Sun</h3><span>☀️</span>
-                    <p>32° / 24°</p>
-                </div>
-
+            <div class="forecast-container" id="forecastContainer">
+                <!-- JavaScript creates forecast cards here -->
             </div>
         </section>
 
         <footer>
-            <p>WeatherNow © 2026 | Built with HTML & CSS</p>
+            <p>WeatherNow © 2026 | Built with HTML, CSS & JavaScript</p>
         </footer>
 
     </main>
 
 </body>
+
 </html>

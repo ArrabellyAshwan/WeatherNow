@@ -1,4 +1,3 @@
-
 :root {
     --primary: #2563eb;
     --background: #eff6ff;
@@ -41,6 +40,9 @@ body {
     margin-top: 8px;
 }
 
+
+/* Search Form */
+
 .search-form {
     display: flex;
     align-items: center;
@@ -48,7 +50,7 @@ body {
     background: var(--card);
     padding: 18px;
     border-radius: 14px;
-    margin-bottom: 25px;
+    margin-bottom: 10px;
 }
 
 .search-form label {
@@ -72,6 +74,48 @@ body {
     border-radius: 8px;
     cursor: pointer;
 }
+
+.search-form button:hover {
+    background: #1d4ed8;
+}
+
+
+/* Validation Message */
+
+#message {
+    color: #dc2626;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+
+/* Temperature Toggle */
+
+.unit-toggle {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.unit-toggle button {
+    padding: 9px 18px;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    background: white;
+    color: var(--primary);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.unit-toggle button:hover,
+.unit-toggle button.active {
+    background: var(--primary);
+    color: white;
+}
+
+
+/* Current Weather */
 
 .current-weather {
     background: linear-gradient(120deg, #2563eb, #60a5fa);
@@ -105,6 +149,9 @@ body {
 .details {
     line-height: 2.2;
 }
+
+
+/* Forecast */
 
 .forecast {
     margin-top: 35px;
@@ -140,6 +187,9 @@ body {
     font-weight: bold;
 }
 
+
+/* Footer */
+
 footer {
     text-align: center;
     margin-top: 40px;
@@ -147,24 +197,26 @@ footer {
     font-size: 13px;
 }
 
+
+/* Mobile Responsive */
+
 @media (max-width: 700px) {
     .search-form {
         flex-wrap: wrap;
     }
-
     .search-form label {
         width: 100%;
     }
-
+    .search-form input {
+        flex-basis: 100%;
+    }
     .current-weather {
         flex-wrap: wrap;
     }
-
     .forecast-container {
         overflow-x: auto;
         padding-bottom: 12px;
     }
-
     .forecast-card {
         min-width: 110px;
     }
