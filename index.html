@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="dashboard">
+
+        <header class="header">
+            <h1>🌤️ WeatherNow</h1>
+            <p>Your daily weather companion</p>
+        </header>
+
+        <form class="search-form">
+            <label for="city">Search City</label>
+            <input type="text" id="city"
+                placeholder="Enter city name">
+            <button type="submit">Search</button>
+        </form>
+
+        <section class="current-weather">
+            <div>
+                <p class="location">Warangal, India</p>
+                <h2>28°C</h2>
+                <p class="condition">☀️ Mostly Sunny</p>
+            </div>
+
+            <div class="weather-icon">☀️</div>
+
+            <div class="details">
+                <p>💨 Wind Speed: 12 km/h</p>
+                <p>💧 Humidity: 65%</p>
+            </div>
+        </section>
+
+        <section class="forecast">
+            <h2>7-Day Forecast</h2>
+
+            <div class="forecast-container">
+
+                <div class="forecast-card">
+                    <h3>Mon</h3><span>☀️</span>
+                    <p>30° / 22°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Tue</h3><span>⛅</span>
+                    <p>29° / 21°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Wed</h3><span>🌧️</span>
+                    <p>26° / 20°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Thu</h3><span>☀️</span>
+                    <p>31° / 23°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Fri</h3><span>☁️</span>
+                    <p>27° / 21°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sat</h3><span>⛅</span>
+                    <p>28° / 22°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sun</h3><span>☀️</span>
+                    <p>32° / 24°</p>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>WeatherNow © 2026 | Built with HTML & CSS</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
