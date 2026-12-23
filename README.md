@@ -54,4 +54,16 @@ Developed as part of Week 3 of the Full Stack Engineer Internship at SkillMe.
 
 ## 📌 Project Status
 
+## Weather Data Attribution
+
+Weather data provided by
+[Open-Meteo](https://open-meteo.com/).
+
+API used:
+- Open-Meteo Geocoding API
+- Open-Meteo Forecast API
+
+Weather data is provided under the CC BY 4.0 license.
+
+
 Week 3 – Live Weather API Integration Completed.
