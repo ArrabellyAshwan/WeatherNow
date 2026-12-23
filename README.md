@@ -1,37 +1,57 @@
-# WeatherNow – City Weather Dashboard
+# 🌦️ WeatherNow – Live Weather Dashboard
 
-A clean and responsive weather dashboard built using HTML, CSS and JavaScript.
+A responsive weather dashboard built using HTML, CSS, and JavaScript that provides real-time weather information and a 7-day forecast using the free Open-Meteo API.
 
-## Week 1 – Dashboard Layout
-- Created responsive weather dashboard using HTML and CSS.
-- Added city search interface.
-- Designed current weather card.
-- Added wind speed, humidity and seven-day forecast.
+## 🚀 Features
 
-## Week 2 – JavaScript Weather Dashboard
-- Created weather data using JavaScript objects and arrays.
-- Implemented dynamic current weather rendering.
-- Generated seven-day forecast cards dynamically.
-- Added Celsius and Fahrenheit temperature conversion.
-- Implemented city search functionality.
-- Added weather condition emojis.
-- Added empty search validation.
-- Implemented dynamic dashboard updates.
+- Search weather by city name.
+- Fetch real weather data using Open-Meteo API.
+- Display current temperature and weather conditions.
+- Show humidity and wind speed.
+- 7-day weather forecast.
+- Celsius (°C) and Fahrenheit (°F) conversion.
+- Weather icons based on weather codes.
+- Loading indicators and error handling.
+- Responsive dashboard design.
 
-## Technologies Used
+## 🛠️ Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
-- Flexbox
-- CSS Variables
-- DOM Manipulation
+- Fetch API
+- Async/Await
+- Open-Meteo REST API
 
-## Project Status
-- Week 1 – Completed and Approved.
-- Week 2 – Completed.
-- Week 3 – Live Weather API integration planned.
+## 🌍 API Integration
 
-## Note
-Currently uses sample weather data. Live weather API integration will be implemented in Week 3.
+This project uses two API services:
 
-Built as part of my SkillMe Full Stack Web Development Internship.
+1. Open-Meteo Geocoding API – Converts city names into geographical coordinates.
+2. Open-Meteo Forecast API – Retrieves current weather information and a 7-day forecast.
+
+## 📂 Project Structure
+
+- index.html
+- style.css
+- script.js
+- README.md
+
+## ▶️ How to Run
+
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Run `index.html` using Live Server.
+4. Search for any city to view its weather.
+
+## 📡 Weather Data Attribution
+
+Weather data provided by [Open-Meteo](https://open-meteo.com/).
+
+## 👨‍💻 Internship
+
+Developed as part of Week 3 of the Full Stack Engineer Internship at SkillMe.
+
+## 📌 Project Status
+
+Week 3 – Live Weather API Integration Completed.
